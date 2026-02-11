@@ -1,2 +1,2 @@
-# emoji-pack-v0.1
-just gtag emojis
+# emoji pack
+useful for commuity servers in messaging app!
